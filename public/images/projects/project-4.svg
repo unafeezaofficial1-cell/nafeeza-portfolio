@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="dbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080D1A"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <radialGradient id="sqlGlow" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.3"/>
+      <stop offset="60%" stop-color="#1E3A8A" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#080D1A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#dbBg)"/>
+  <rect width="800" height="500" fill="url(#sqlGlow)"/>
+
+  <!-- Matrix Grid -->
+  <g stroke="#38BDF8" stroke-opacity="0.1" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="200" y1="0" x2="200" y2="500"/>
+    <line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="600" y1="0" x2="600" y2="500"/>
+  </g>
+
+  <!-- Database SQL Architecture Console Window -->
+  <g transform="translate(100, 60)">
+    <rect x="0" y="0" width="600" height="340" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5"/>
+    <rect x="0" y="0" width="600" height="42" rx="14" fill="#1E293B" fill-opacity="0.7"/>
+    <circle cx="28" cy="21" r="5" fill="#EF4444" opacity="0.8"/>
+    <circle cx="46" cy="21" r="5" fill="#F59E0B" opacity="0.8"/>
+    <circle cx="64" cy="21" r="5" fill="#10B981" opacity="0.8"/>
+    <text x="300" y="26" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A3B8" text-anchor="middle" letter-spacing="1">
+      RELATIONAL SQL ARCHITECTURE // AWS RDS DATA PIPELINE
+    </text>
+
+    <!-- Visual Database Cylinders -->
+    <g transform="translate(40, 70)">
+      {/* DB Cylinder 1 */}
+      <ellipse cx="60" cy="30" rx="50" ry="16" fill="#1E3A8A" stroke="#38BDF8" stroke-width="1.5"/>
+      <path d="M 10 30 L 10 80 A 50 16 0 0 0 110 80 L 110 30 Z" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+      <path d="M 10 55 A 50 16 0 0 0 110 55" fill="none" stroke="#38BDF8" stroke-width="1" stroke-dasharray="2,2"/>
+      <text x="60" y="60" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="bold" fill="#F8FAFC" text-anchor="middle">PRIMARY DB</text>
+      <text x="60" y="74" font-family="'JetBrains Mono', monospace" font-size="8" fill="#38BDF8" text-anchor="middle">AWS RDS</text>
+
+      {/* Relational Link arrow */}
+      <path d="M 120 55 L 180 55" stroke="#10B981" stroke-width="2" stroke-dasharray="3,2"/>
+
+      {/* DB Cylinder 2 */}
+      <g transform="translate(190, 0)">
+        <ellipse cx="60" cy="30" rx="50" ry="16" fill="#1E3A8A" stroke="#10B981" stroke-width="1.5"/>
+        <path d="M 10 30 L 10 80 A 50 16 0 0 0 110 80 L 110 30 Z" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+        <path d="M 10 55 A 50 16 0 0 0 110 55" fill="none" stroke="#10B981" stroke-width="1" stroke-dasharray="2,2"/>
+        <text x="60" y="60" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="bold" fill="#F8FAFC" text-anchor="middle">VIEW STAGING</text>
+        <text x="60" y="74" font-family="'JetBrains Mono', monospace" font-size="8" fill="#10B981" text-anchor="middle">MATERIALIZED</text>
+      </g>
+    </g>
+
+    <!-- Query Editor Panel -->
+    <rect x="360" y="65" width="215" height="135" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="375" y="85" font-family="'JetBrains Mono', monospace" font-size="9" fill="#38BDF8">OPTIMIZED QUERY EXEC</text>
+    <rect x="375" y="98" width="185" height="16" rx="2" fill="#0F172A"/>
+    <text x="382" y="110" font-family="'JetBrains Mono', monospace" font-size="8" fill="#10B981">CREATE OR REPLACE VIEW</text>
+    <rect x="375" y="120" width="185" height="16" rx="2" fill="#0F172A"/>
+    <text x="382" y="132" font-family="'JetBrains Mono', monospace" font-size="8" fill="#F8FAFC">SELECT * FROM ledger_txn</text>
+    <rect x="375" y="142" width="185" height="16" rx="2" fill="#0F172A"/>
+    <text x="382" y="154" font-family="'JetBrains Mono', monospace" font-size="8" fill="#F59E0B">INDEX (txn_id, account)</text>
+    <text x="375" y="185" font-family="'JetBrains Mono', monospace" font-size="8" fill="#10B981">EXECUTION TIME: 14ms</text>
+
+    <!-- Lower Performance Cards -->
+    <rect x="25" y="215" width="550" height="100" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="40" y="238" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8" letter-spacing="1">
+      RELATIONAL DATABASE TUNING & THROUGHPUT
+    </text>
+
+    <rect x="40" y="250" width="165" height="50" rx="4" fill="#0F172A"/>
+    <text x="50" y="268" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">RETRIEVAL LATENCY</text>
+    <text x="50" y="290" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="bold" fill="#10B981">&lt; 16ms SUB-SECOND</text>
+
+    <rect x="230" y="250" width="165" height="50" rx="4" fill="#0F172A"/>
+    <text x="240" y="268" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">DATA RECONCILIATION</text>
+    <text x="240" y="290" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="bold" fill="#38BDF8">100% BALANCED</text>
+
+    <rect x="420" y="250" width="145" height="50" rx="4" fill="#0F172A"/>
+    <text x="430" y="268" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">INFRASTRUCTURE</text>
+    <text x="430" y="290" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="bold" fill="#F59E0B">AWS EC2 + RDS</text>
+  </g>
+
+  <!-- Editorial labels -->
+  <text x="40" y="460" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A3B8" letter-spacing="2">PROJECT 04</text>
+  <text x="760" y="460" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38BDF8" letter-spacing="1" text-anchor="end">SQL / AWS RDS / PERFORMANCE TUNING</text>
+</svg>

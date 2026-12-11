@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="15" x2="780" y2="490" gradientUnits="userSpaceOnUse"><stop stop-color="#211F3F"/><stop offset="1" stop-color="#343351"/></linearGradient>
+    <linearGradient id="gold" x1="285" y1="117" x2="510" y2="397" gradientUnits="userSpaceOnUse"><stop stop-color="#F1D991"/><stop offset=".45" stop-color="#B78343"/><stop offset="1" stop-color="#E8C979"/></linearGradient>
+    <linearGradient id="ribbon" x1="345" y1="298" x2="449" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#557DAA"/><stop offset="1" stop-color="#28466F"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
+  <text x="54" y="48" fill="#D9C6F0" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2.5">SPECIAL INITIATIVE</text>
+  <rect x="637" y="24" width="112" height="31" rx="15" fill="#393756" stroke="#C5A45C" stroke-opacity=".8"/>
+  <text x="693" y="44" text-anchor="middle" fill="#F1E2BA" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">VISUAL PREVIEW</text>
+  <text x="54" y="68" fill="#B4B0CC" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.3">NOT THE CERTIFICATE</text>
+  <path d="m400 111 45 26 52-5 9 51 40 34-23 48 10 50-50 17-28 43-55-19-55 19-28-43-50-17 10-50-23-48 40-34 9-51 52 5 45-26Z" fill="#302F4B" stroke="url(#gold)" stroke-width="3"/>
+  <circle cx="400" cy="247" r="89" fill="#3B3A58" stroke="url(#gold)" stroke-width="4"/>
+  <circle cx="400" cy="247" r="72" stroke="#D4B772" stroke-opacity=".8" stroke-dasharray="2 7"/>
+  <path d="m400 190 16 34 37 5-27 26 6 37-32-18-32 18 6-37-27-26 37-5 16-34Z" fill="url(#gold)"/>
+  <path d="M354 324 343 413l57-32 58 32-12-89" fill="url(#ribbon)" stroke="#C9A95F" stroke-width="2"/>
+  <path d="m354 352 44 26m47-26-44 26" stroke="#D6BD83" stroke-opacity=".7" stroke-width="2"/>
+  <g stroke="#91D9E8" stroke-opacity=".54" stroke-width="1.5">
+    <path d="m151 179 56 34 47-30m345 0 47 30 56-34M169 326l48-28 36 36m330-36 48 28 36-28"/>
+  </g>
+  <g fill="#A9E9F0"><circle cx="151" cy="179" r="4"/><circle cx="207" cy="213" r="4"/><circle cx="254" cy="183" r="4"/><circle cx="645" cy="183" r="4"/><circle cx="692" cy="213" r="4"/><circle cx="748" cy="179" r="4"/><circle cx="169" cy="326" r="4"/><circle cx="217" cy="298" r="4"/><circle cx="253" cy="334" r="4"/><circle cx="583" cy="334" r="4"/><circle cx="631" cy="298" r="4"/><circle cx="667" cy="326" r="4"/></g>
+  <path d="M54 452h692" stroke="#B5AACA" stroke-opacity=".35"/>
+  <text x="54" y="474" fill="#C9B78F" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">A DISTINCTIVE MOMENT OF ACHIEVEMENT</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="28" y1="20" x2="760" y2="490" gradientUnits="userSpaceOnUse"><stop stop-color="#F7F5F0"/><stop offset="1" stop-color="#DDE8F2"/></linearGradient>
+    <linearGradient id="bar" x1="54" y1="80" x2="747" y2="80" gradientUnits="userSpaceOnUse"><stop stop-color="#1D3D69"/><stop offset="1" stop-color="#275485"/></linearGradient>
+    <linearGradient id="chart" x1="570" y1="190" x2="720" y2="385" gradientUnits="userSpaceOnUse"><stop stop-color="#6CC7AE"/><stop offset="1" stop-color="#3D83C6"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
+  <text x="54" y="48" fill="#275485" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2.5">PYTHON DEVELOPMENT</text>
+  <rect x="637" y="24" width="112" height="31" rx="15" fill="#E8F0F7" stroke="#7D9DB9"/>
+  <text x="693" y="44" text-anchor="middle" fill="#315B7D" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">VISUAL PREVIEW</text>
+  <text x="54" y="68" fill="#75889A" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.3">NOT THE CERTIFICATE</text>
+  <rect x="50" y="92" width="700" height="336" rx="18" fill="#FFFFFF" stroke="#C9D7E3"/>
+  <path d="M50 110a18 18 0 0 1 18-18h664a18 18 0 0 1 18 18v34H50v-34Z" fill="url(#bar)"/>
+  <circle cx="76" cy="118" r="5" fill="#F1A483"/><circle cx="94" cy="118" r="5" fill="#EAC66A"/><circle cx="112" cy="118" r="5" fill="#83D5AD"/>
+  <rect x="142" y="107" width="190" height="22" rx="7" fill="#FFFFFF" fill-opacity=".12"/>
+  <text x="158" y="122" fill="#DBE9F5" font-family="Arial,sans-serif" font-size="10">analysis_pipeline.py</text>
+  <rect x="50" y="144" width="58" height="284" fill="#F3F6F8"/>
+  <g fill="#99AAB6" font-family="monospace" font-size="13" text-anchor="end">
+    <text x="91" y="178">01</text><text x="91" y="210">02</text><text x="91" y="242">03</text><text x="91" y="274">04</text><text x="91" y="306">05</text><text x="91" y="338">06</text><text x="91" y="370">07</text><text x="91" y="402">08</text>
+  </g>
+  <g font-family="monospace" font-size="15">
+    <text x="129" y="178"><tspan fill="#7B57B2">import</tspan><tspan fill="#374B5B"> pandas </tspan><tspan fill="#7B57B2">as</tspan><tspan fill="#3F8C87"> pd</tspan></text>
+    <text x="129" y="210"><tspan fill="#6F7D8A"># prepare a clean dataset</tspan></text>
+    <text x="129" y="242"><tspan fill="#356AA0">def</tspan><tspan fill="#314556"> summarize</tspan><tspan fill="#7B57B2">(</tspan><tspan fill="#B46D3D">records</tspan><tspan fill="#7B57B2">):</tspan></text>
+    <text x="153" y="274"><tspan fill="#314556">data = </tspan><tspan fill="#3F8C87">pd</tspan><tspan fill="#7B57B2">.</tspan><tspan fill="#356AA0">DataFrame</tspan><tspan fill="#7B57B2">(</tspan><tspan fill="#314556">records</tspan><tspan fill="#7B57B2">)</tspan></text>
+    <text x="153" y="306"><tspan fill="#314556">clean = data.</tspan><tspan fill="#356AA0">dropna</tspan><tspan fill="#7B57B2">()</tspan></text>
+    <text x="153" y="338"><tspan fill="#314556">result = clean.</tspan><tspan fill="#356AA0">groupby</tspan><tspan fill="#7B57B2">(</tspan><tspan fill="#B46D3D">"month"</tspan><tspan fill="#7B57B2">)</tspan></text>
+    <text x="177" y="370"><tspan fill="#314556">[</tspan><tspan fill="#B46D3D">"value"</tspan><tspan fill="#314556">].</tspan><tspan fill="#356AA0">mean</tspan><tspan fill="#7B57B2">()</tspan></text>
+    <text x="153" y="402"><tspan fill="#356AA0">return</tspan><tspan fill="#314556"> result</tspan></text>
+  </g>
+  <rect x="532" y="160" width="192" height="238" rx="14" fill="#F5F8FA" stroke="#D5E0E7"/>
+  <text x="552" y="188" fill="#35516A" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1">DATA PROCESSING</text>
+  <text x="552" y="208" fill="#8A9AA6" font-family="Arial,sans-serif" font-size="10">Records by category</text>
+  <path d="M552 350h150M552 308h150M552 266h150" stroke="#DDE5EA" stroke-width="1"/>
+  <g fill="url(#chart)">
+    <rect x="567" y="293" width="22" height="57" rx="5"/><rect x="601" y="266" width="22" height="84" rx="5"/>
+    <rect x="635" y="235" width="22" height="115" rx="5"/><rect x="669" y="250" width="22" height="100" rx="5"/>
+  </g>
+  <path d="m568 239 34-23 34 8 34-25 34 10" stroke="#CF9A54" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#7890A2" font-family="Arial,sans-serif" font-size="8"><text x="568" y="369">A</text><text x="602" y="369">B</text><text x="636" y="369">C</text><text x="670" y="369">D</text></g>
+  <path d="M54 452h692" stroke="#C4D3DE"/>
+  <text x="54" y="474" fill="#52738E" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">CLEAN CODE · STRUCTURED DATA · INSIGHT</text>
+</svg>

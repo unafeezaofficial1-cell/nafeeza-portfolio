@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="uslrrBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="50%" stop-color="#1C2541"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="axiGlow" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.3"/>
+      <stop offset="70%" stop-color="#1E3A8A" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0B132B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#uslrrBg)"/>
+  <rect width="800" height="500" fill="url(#axiGlow)"/>
+
+  <!-- Matrix Grid -->
+  <g stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="200" y1="0" x2="200" y2="500"/>
+    <line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="600" y1="0" x2="600" y2="500"/>
+  </g>
+
+  <!-- AxiomSL ControllerView USLRR Workspace Window -->
+  <g transform="translate(100, 60)">
+    <rect x="0" y="0" width="600" height="340" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1.5"/>
+    <rect x="0" y="0" width="600" height="42" rx="14" fill="#1E293B" fill-opacity="0.7"/>
+    <circle cx="28" cy="21" r="5" fill="#EF4444" opacity="0.8"/>
+    <circle cx="46" cy="21" r="5" fill="#F59E0B" opacity="0.8"/>
+    <circle cx="64" cy="21" r="5" fill="#10B981" opacity="0.8"/>
+    <text x="300" y="26" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A3B8" text-anchor="middle" letter-spacing="1">
+      AXIOMSL CONTROLLERVIEW // USLRR REGULATORY REPORTING PIPELINE
+    </text>
+
+    <!-- Schema Table & SQL Views -->
+    <rect x="25" y="65" width="260" height="130" rx="6" fill="#1E293B" stroke="#334155"/>
+    <text x="35" y="85" font-family="'JetBrains Mono', monospace" font-size="9" fill="#38BDF8">SQL VIEW EXTRACTION & VALIDATION</text>
+    <rect x="35" y="98" width="240" height="18" fill="#0F172A" rx="3"/>
+    <text x="42" y="111" font-family="'JetBrains Mono', monospace" font-size="8" fill="#10B981">SELECT reporting_id, balance, risk_weight</text>
+    <rect x="35" y="122" width="240" height="18" fill="#0F172A" rx="3"/>
+    <text x="42" y="135" font-family="'JetBrains Mono', monospace" font-size="8" fill="#F8FAFC">FROM uslrr_regulatory_base_views</text>
+    <rect x="35" y="146" width="240" height="18" fill="#0F172A" rx="3"/>
+    <text x="42" y="159" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">WHERE compliance_status = 'VERIFIED'</text>
+    <text x="35" y="185" font-family="'JetBrains Mono', monospace" font-size="8" fill="#10B981">0 ERRORS • AUTO-VALIDATION PASSED</text>
+
+    <!-- Azure DevOps CI/CD & AWS RDS status -->
+    <rect x="315" y="65" width="260" height="130" rx="6" fill="#1E293B" stroke="#2563EB" stroke-opacity="0.5"/>
+    <text x="325" y="85" font-family="'JetBrains Mono', monospace" font-size="9" fill="#60A5FA">AZURE DEVOPS & AWS INFRASTRUCTURE</text>
+    <rect x="325" y="98" width="240" height="26" fill="#0F172A" rx="3"/>
+    <text x="335" y="115" font-family="'JetBrains Mono', monospace" font-size="8" fill="#38BDF8">CI/CD PIPELINE: RELEASE AUTOMATED</text>
+    <rect x="325" y="132" width="240" height="26" fill="#0F172A" rx="3"/>
+    <text x="335" y="149" font-family="'JetBrains Mono', monospace" font-size="8" fill="#10B981">AWS RDS: MANAGED & CONNECTED</text>
+    <text x="325" y="185" font-family="'JetBrains Mono', monospace" font-size="8" fill="#F59E0B">AWS EC2 INSTANCE: ACTIVE / RUNNING</text>
+
+    <!-- Lower Benchmarks Bar -->
+    <rect x="25" y="215" width="550" height="100" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="40" y="238" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8" letter-spacing="1">
+      REGULATORY COMPLIANCE & AUTOMATION IMPACT (ASL)
+    </text>
+
+    <rect x="40" y="250" width="165" height="50" rx="4" fill="#0F172A"/>
+    <text x="50" y="268" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">DELIVERY TIME</text>
+    <text x="50" y="290" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="bold" fill="#10B981">REDUCED VIA ASL</text>
+
+    <rect x="230" y="250" width="165" height="50" rx="4" fill="#0F172A"/>
+    <text x="240" y="268" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">ACCURACY</text>
+    <text x="240" y="290" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="bold" fill="#38BDF8">PRE-PUBLISH VALIDATION</text>
+
+    <rect x="420" y="250" width="145" height="50" rx="4" fill="#0F172A"/>
+    <text x="430" y="268" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">AUDIT COMPLIANCE</text>
+    <text x="430" y="290" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="bold" fill="#F59E0B">USLRR BANKING</text>
+  </g>
+
+  <!-- Editorial Labels -->
+  <text x="40" y="460" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A3B8" letter-spacing="2">PROJECT 02</text>
+  <text x="760" y="460" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38BDF8" letter-spacing="1" text-anchor="end">AXIOMSL / SQL / AZURE DEVOPS</text>
+</svg>

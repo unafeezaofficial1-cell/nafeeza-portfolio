@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="10" x2="770" y2="500" gradientUnits="userSpaceOnUse"><stop stop-color="#081B36"/><stop offset="1" stop-color="#123D69"/></linearGradient>
+    <linearGradient id="glow" x1="150" y1="110" x2="650" y2="410" gradientUnits="userSpaceOnUse"><stop stop-color="#48D8FF"/><stop offset="1" stop-color="#538BFF"/></linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16365A"/><stop offset="1" stop-color="#0D2747"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
+  <circle cx="605" cy="142" r="95" fill="#33B9FF" opacity=".14" filter="url(#soft)"/>
+  <path d="M56 77h688" stroke="#90CFFF" stroke-opacity=".14"/>
+  <text x="58" y="52" fill="#9AEAFF" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="3">CLOUD INFRASTRUCTURE</text>
+  <rect x="637" y="28" width="112" height="31" rx="15" fill="#123654" stroke="#66DFFF" stroke-opacity=".55"/>
+  <text x="693" y="48" text-anchor="middle" fill="#B7F1FF" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">VISUAL PREVIEW</text>
+  <text x="58" y="69" fill="#95AFCB" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">NOT THE CERTIFICATE</text>
+  <g stroke="url(#glow)" stroke-width="2.5" opacity=".95">
+    <path d="M245 190 342 140 438 190 536 140 629 190"/>
+    <path d="M245 190v112l98 51 95-51 98 51 93-51V190"/>
+    <path d="M342 140v112l96 51V190m98-50v112l93 51"/>
+  </g>
+  <g fill="#55DFFF">
+    <circle cx="245" cy="190" r="5"/><circle cx="342" cy="140" r="5"/><circle cx="438" cy="190" r="5"/><circle cx="536" cy="140" r="5"/><circle cx="629" cy="190" r="5"/>
+    <circle cx="245" cy="302" r="5"/><circle cx="342" cy="252" r="5"/><circle cx="438" cy="302" r="5"/><circle cx="536" cy="252" r="5"/><circle cx="629" cy="302" r="5"/>
+  </g>
+  <g fill="url(#panel)" stroke="#66DFFF" stroke-opacity=".62">
+    <rect x="89" y="153" width="116" height="170" rx="12"/><rect x="300" y="105" width="84" height="70" rx="12"/>
+    <rect x="396" y="155" width="84" height="70" rx="12"/><rect x="494" y="105" width="84" height="70" rx="12"/>
+    <rect x="588" y="155" width="84" height="70" rx="12"/><rect x="389" y="299" width="98" height="82" rx="12"/>
+    <rect x="585" y="299" width="88" height="82" rx="12"/>
+  </g>
+  <g fill="#59DFFF" opacity=".9">
+    <rect x="112" y="177" width="70" height="5" rx="2.5"/><rect x="112" y="191" width="50" height="4" rx="2"/>
+    <rect x="112" y="209" width="70" height="5" rx="2.5"/><rect x="112" y="223" width="50" height="4" rx="2"/>
+    <rect x="112" y="241" width="70" height="5" rx="2.5"/><rect x="112" y="255" width="50" height="4" rx="2"/>
+    <path d="M326 128h30m-30 10h30m-30 10h22M422 178h30m-30 10h30m-30 10h22M520 128h30m-30 10h30m-30 10h22M614 178h30m-30 10h30m-30 10h22" stroke="#8EEAFF" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="#D6F8FF">
+    <path d="M424 344c0-9 7-16 16-16 3 0 6 1 8 2 4-9 13-15 23-15 13 0 24 11 24 24 8 1 14 7 14 15 0 9-7 16-16 16h-53c-9 0-16-7-16-16 0-4 0-7 0-10Z" opacity=".92"/>
+    <ellipse cx="629" cy="326" rx="31" ry="12"/><path d="M598 326v28c0 7 14 13 31 13s31-6 31-13v-28" stroke="#D6F8FF" stroke-width="3"/><path d="M598 340c0 7 14 13 31 13s31-6 31-13" stroke="#D6F8FF" stroke-width="2"/>
+  </g>
+  <text x="87" y="355" fill="#A9BED4" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.4">CONNECTED COMPUTE</text>
+  <text x="388" y="406" fill="#A9BED4" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.4">DATA &amp; STORAGE</text>
+  <path d="M80 437h640" stroke="#8FC9F2" stroke-opacity=".18"/>
+  <text x="80" y="460" fill="#81C8EA" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">CONNECTED CLOUD SERVICES</text>
+  <circle cx="703" cy="455" r="3" fill="#54E4FF"/>
+</svg>

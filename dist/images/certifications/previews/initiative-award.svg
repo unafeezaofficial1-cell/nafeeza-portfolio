@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="10" x2="760" y2="495" gradientUnits="userSpaceOnUse"><stop stop-color="#152943"/><stop offset="1" stop-color="#293958"/></linearGradient>
+    <linearGradient id="gold" x1="290" y1="135" x2="506" y2="384" gradientUnits="userSpaceOnUse"><stop stop-color="#F2D995"/><stop offset=".5" stop-color="#B9853F"/><stop offset="1" stop-color="#E3C47A"/></linearGradient>
+    <radialGradient id="light" cx="0" cy="0" r="1" gradientTransform="matrix(0 182 -182 0 400 250)" gradientUnits="userSpaceOnUse"><stop stop-color="#D8BB78" stop-opacity=".22"/><stop offset="1" stop-color="#D8BB78" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/><circle cx="400" cy="250" r="206" fill="url(#light)"/>
+  <text x="54" y="48" fill="#F0D590" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2.5">INITIATIVE &amp; ACHIEVEMENT</text>
+  <rect x="637" y="24" width="112" height="31" rx="15" fill="#34415A" stroke="#D0AD60" stroke-opacity=".8"/>
+  <text x="693" y="44" text-anchor="middle" fill="#F3E2B6" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">VISUAL PREVIEW</text>
+  <text x="54" y="68" fill="#BAC5D1" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.3">NOT THE CERTIFICATE</text>
+  <path d="m400 116 38 62 72 16-48 54 7 73-69-30-69 30 7-73-48-54 72-16 38-62Z" fill="#263752" stroke="url(#gold)" stroke-width="4" stroke-linejoin="round"/>
+  <path d="m400 153 25 43 50 11-34 38 5 50-46-21-46 21 5-50-34-38 50-11 25-43Z" fill="url(#gold)" stroke="#F6E2A8" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="400" cy="246" r="132" stroke="#D1B36C" stroke-opacity=".45" stroke-width="1.5" stroke-dasharray="2 10"/>
+  <circle cx="400" cy="246" r="151" stroke="#89B5DB" stroke-opacity=".28"/>
+  <path d="M343 330 357 395l43-29 44 29 13-65" fill="#A9793B" stroke="#E4C77D" stroke-width="2"/>
+  <path d="M354 362 371 378m74-16-17 16" stroke="#F4D993" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#E3C77F">
+    <path d="m199 193 4 11 12 1-9 8 3 12-10-6-10 6 3-12-9-8 12-1 4-11Zm401 0 4 11 12 1-9 8 3 12-10-6-10 6 3-12-9-8 12-1 4-11ZM217 298l3 8 9 1-7 6 2 9-7-5-8 5 2-9-7-6 9-1 4-8Zm365 0 3 8 9 1-7 6 2 9-8-5-7 5 2-9-7-6 9-1 4-8Z"/>
+  </g>
+  <path d="M54 452h692" stroke="#9DABC0" stroke-opacity=".4"/>
+  <text x="54" y="474" fill="#C5B887" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">CREATIVITY · INITIATIVE · CONTRIBUTION</text>
+</svg>

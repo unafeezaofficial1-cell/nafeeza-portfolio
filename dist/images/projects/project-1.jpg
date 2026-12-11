@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="spamBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <radialGradient id="mlGlow" cx="0.5" cy="0.4" r="0.6">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.3"/>
+      <stop offset="70%" stop-color="#1E3A8A" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#spamBg)"/>
+  <rect width="800" height="500" fill="url(#mlGlow)"/>
+
+  <!-- Matrix Grid -->
+  <g stroke="#38BDF8" stroke-opacity="0.1" stroke-width="1">
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="400" x2="800" y2="400"/>
+    <line x1="200" y1="0" x2="200" y2="500"/>
+    <line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="600" y1="0" x2="600" y2="500"/>
+  </g>
+
+  <!-- Interactive Machine Learning Pipeline Dashboard -->
+  <g transform="translate(100, 60)">
+    <!-- Dashboard Frame -->
+    <rect x="0" y="0" width="600" height="340" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1.5"/>
+
+    <!-- Header bar -->
+    <rect x="0" y="0" width="600" height="42" rx="14" fill="#1E293B" fill-opacity="0.7"/>
+    <circle cx="28" cy="21" r="5" fill="#EF4444" opacity="0.8"/>
+    <circle cx="46" cy="21" r="5" fill="#F59E0B" opacity="0.8"/>
+    <circle cx="64" cy="21" r="5" fill="#10B981" opacity="0.8"/>
+    <text x="300" y="26" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A3B8" text-anchor="middle" letter-spacing="1">
+      NLP SPAM CLASSIFICATION ENGINE // SCIKIT-LEARN & PYTHON
+    </text>
+
+    <!-- Pipeline Step 1: Input Raw Text -->
+    <rect x="25" y="65" width="160" height="110" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="35" y="85" font-family="'JetBrains Mono', monospace" font-size="9" fill="#38BDF8">01 // TEXT PREPROCESSING</text>
+    <rect x="35" y="98" width="140" height="4" rx="2" fill="#94A3B8" opacity="0.6"/>
+    <rect x="35" y="108" width="110" height="4" rx="2" fill="#94A3B8" opacity="0.4"/>
+    <rect x="35" y="118" width="130" height="4" rx="2" fill="#94A3B8" opacity="0.5"/>
+    <text x="35" y="145" font-family="'JetBrains Mono', monospace" font-size="8" fill="#10B981">TOKENIZE • STOPWORDS • TF-IDF</text>
+    <text x="35" y="160" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">N-Gram Vectorizer</text>
+
+    <!-- Arrow 1 -->
+    <path d="M 195 120 L 215 120" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="3,2"/>
+
+    <!-- Pipeline Step 2: Model Architecture -->
+    <rect x="220" y="65" width="160" height="110" rx="8" fill="#1E293B" stroke="#2563EB" stroke-width="1.5"/>
+    <text x="230" y="85" font-family="'JetBrains Mono', monospace" font-size="9" fill="#60A5FA">02 // CLASSIFIER MODEL</text>
+    <circle cx="300" cy="120" r="22" fill="#1E3A8A" fill-opacity="0.4" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="300" y="123" font-family="'JetBrains Mono', monospace" font-size="8" fill="#F8FAFC" text-anchor="middle">MODEL</text>
+    <text x="230" y="160" font-family="'JetBrains Mono', monospace" font-size="8" fill="#10B981">MultinomialNB / SVM</text>
+
+    <!-- Arrow 2 -->
+    <path d="M 390 120 L 410 120" stroke="#38BDF8" stroke-width="2" stroke-dasharray="3,2"/>
+
+    <!-- Pipeline Step 3: Classification Result -->
+    <rect x="415" y="65" width="160" height="110" rx="8" fill="#1E293B" stroke="#10B981"/>
+    <text x="425" y="85" font-family="'JetBrains Mono', monospace" font-size="9" fill="#10B981">03 // INFERENCE OUTPUT</text>
+    <rect x="425" y="100" width="140" height="28" rx="4" fill="#0F172A" stroke="#10B981" stroke-width="1"/>
+    <text x="435" y="118" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="bold" fill="#10B981">HAM (LEGITIMATE)</text>
+    <rect x="425" y="135" width="140" height="28" rx="4" fill="#0F172A" stroke="#EF4444" stroke-width="1"/>
+    <text x="435" y="153" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="bold" fill="#EF4444">SPAM (DETECTED)</text>
+
+    <!-- Lower section: Evaluation Metrics -->
+    <rect x="25" y="195" width="550" height="120" rx="8" fill="#1E293B" stroke="#334155"/>
+    <text x="40" y="218" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94A3B8" letter-spacing="1">
+      MODEL PERFORMANCE EVALUATION METRICS
+    </text>
+
+    <!-- Metrics Cards -->
+    <rect x="40" y="230" width="115" height="65" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+    <text x="50" y="250" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">ACCURACY</text>
+    <text x="50" y="278" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="bold" fill="#38BDF8">OPTIMIZED</text>
+
+    <rect x="175" y="230" width="115" height="65" rx="6" fill="#0F172A" stroke="#10B981" stroke-opacity="0.4"/>
+    <text x="185" y="250" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">PRECISION</text>
+    <text x="185" y="278" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="bold" fill="#10B981">EVALUATED</text>
+
+    <rect x="310" y="230" width="115" height="65" rx="6" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.4"/>
+    <text x="320" y="250" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">RECALL</text>
+    <text x="320" y="278" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="bold" fill="#F59E0B">VALIDATED</text>
+
+    <rect x="445" y="230" width="115" height="65" rx="6" fill="#0F172A" stroke="#8B5CF6" stroke-opacity="0.4"/>
+    <text x="455" y="250" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94A3B8">F1-SCORE</text>
+    <text x="455" y="278" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="bold" fill="#8B5CF6">ANALYZED</text>
+  </g>
+
+  <!-- Editorial labels -->
+  <text x="40" y="460" font-family="'JetBrains Mono', monospace" font-size="11" fill="#94A3B8" letter-spacing="2">PROJECT 01</text>
+  <text x="760" y="460" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38BDF8" letter-spacing="1" text-anchor="end">PYTHON / NLP / SCIKIT-LEARN</text>
+</svg>
